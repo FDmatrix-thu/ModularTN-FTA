@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<opsa-mef>
+  <define-fault-tree name="Example">
+    <define-gate name="TOP">
+      <or><gate name="A"/><gate name="B"/></or>
+    </define-gate>
+    <define-gate name="A">
+      <and><basic-event name="X"/><basic-event name="Y"/></and>
+    </define-gate>
+    <define-gate name="B">
+      <and><basic-event name="X"/><basic-event name="Z"/></and>
+    </define-gate>
+  </define-fault-tree>
+  <model-data>
+    <define-basic-event name="X"><float value="0.1"/></define-basic-event>
+    <define-basic-event name="Y"><float value="0.2"/></define-basic-event>
+    <define-basic-event name="Z"><float value="0.3"/></define-basic-event>
+  </model-data>
+</opsa-mef>

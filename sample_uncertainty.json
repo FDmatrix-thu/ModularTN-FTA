@@ -1,0 +1,51 @@
+{
+  "count": 10000,
+  "sampling": "lhs",
+  "replicates": 10,
+  "seed": 42,
+  "batch_size": 1024,
+  "linear": true,
+  "moments": true,
+  "save_samples": false,
+  "variables": [
+    {
+      "id": "event:X",
+      "family": "beta",
+      "params": {
+        "alpha": 9,
+        "beta": 81
+      },
+      "targets": [
+        {
+          "event": "X"
+        }
+      ]
+    },
+    {
+      "id": "event:Y",
+      "family": "beta",
+      "params": {
+        "alpha": 8,
+        "beta": 32
+      },
+      "targets": [
+        {
+          "event": "Y"
+        }
+      ]
+    },
+    {
+      "id": "event:Z",
+      "family": "beta",
+      "params": {
+        "alpha": 6,
+        "beta": 14
+      },
+      "targets": [
+        {
+          "event": "Z"
+        }
+      ]
+    }
+  ]
+}

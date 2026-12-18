@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<opsa-mef>
+  <!-- Shared cause .02, individual causes .08 each. P(T) = .026272. -->
+  <define-fault-tree name="Pair">
+    <define-gate name="T"><and><basic-event name="A"/><basic-event name="B"/></and></define-gate>
+  </define-fault-tree>
+  <model-data>
+    <define-basic-event name="A"><float value="0.1"/></define-basic-event>
+    <define-basic-event name="B"><float value="0.1"/></define-basic-event>
+  </model-data>
+  <define-CCF-group name="PairGroup" model="beta-factor">
+    <members><basic-event name="A"/><basic-event name="B"/></members>
+    <distribution><float value="0.1"/></distribution>
+    <factor level="2"><float value="0.2"/></factor>
+  </define-CCF-group>
+</opsa-mef>
